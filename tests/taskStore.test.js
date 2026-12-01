@@ -9,7 +9,7 @@ import {
   escapeHtml,
   saveTasks,
   loadTasks,
-} from '../tehtava4/taskStore.js';
+} from '../tehtava4/public/taskStore.js';
 
 const STORAGE_KEY = 'todo_tasks_v1';
 const NOW = 1_700_000_000_000;

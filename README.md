@@ -1,6 +1,6 @@
 # Testaus web-sovelluksissa: yksikkötestaus
 
-Ravintola-tehtävät 1 ja 2 sekä tehtävän 4 testaus-todo-yksikkötestit, testit tehty Vitestillä.
+Ravintola-tehtävät 1 ja 2 sekä tehtävän 4 testaus-todo-sovelluksen testit. Yksikkötestit on tehty Vitestillä ja E2E-testit Cypressillä.
 
 ## Ajaminen
 
@@ -9,14 +9,24 @@ npm install
 npm test
 ```
 
+Tehtävän 4 E2E-testit (Cypress). Komento käynnistää sovelluksen osoitteeseen http://localhost:5173, ajaa testit ja sammuttaa palvelimen:
+
+```
+npm run test:e2e
+```
+
+Testit voi ajaa myös Cypressin omassa ikkunassa: käynnistä sovellus komennolla `npm start` ja aja toisessa terminaalissa `npm run cy:open`.
+
 ## Tiedostot
 
 - `tehtava1/ravintola.js`: tehtävän 1 ohjelmakoodi
 - `tehtava2/ravintola.js`: tehtävän 2 päivitetty ohjelmakoodi omilla muutoksilla
 - `tests/ravintola.test.js`: tehtävän 1 testit (1.1-1.3)
 - `tests/ravintola_updated.test.js`: tehtävän 2 testit (testitapaukset 1-3)
-- `tehtava4/taskStore.js`: testaus-todo-sovelluksen tehtävälogiikka (kopio repositoriosta hsateila/testaus-todo)
+- `tehtava4/`: testaus-todo-sovellus (`server.js` ja `public/`), kopio repositoriosta hsateila/testaus-todo
 - `tests/taskStore.test.js`: tehtävän 4 yksikkötestit testaussuunnitelman mukaan (YT-01–YT-09)
+- `cypress/e2e/todo.cy.js`: tehtävän 4 E2E-testit testaussuunnitelman mukaan (E2E-01–E2E-11)
+- `cypress.config.js`: Cypressin asetukset
 
 ## Vapaaehtoinen extra: mitä muuta koodissa pitäisi muuttaa?
 
