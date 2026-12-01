@@ -1,6 +1,6 @@
 # Testaus web-sovelluksissa: yksikkötestaus
 
-Ravintola-tehtävät 1 ja 2, testit tehty Vitestillä.
+Ravintola-tehtävät 1 ja 2 sekä tehtävän 4 testaus-todo-yksikkötestit, testit tehty Vitestillä.
 
 ## Ajaminen
 
@@ -15,6 +15,8 @@ npm test
 - `tehtava2/ravintola.js`: tehtävän 2 päivitetty ohjelmakoodi omilla muutoksilla
 - `tests/ravintola.test.js`: tehtävän 1 testit (1.1-1.3)
 - `tests/ravintola_updated.test.js`: tehtävän 2 testit (testitapaukset 1-3)
+- `tehtava4/taskStore.js`: testaus-todo-sovelluksen tehtävälogiikka (kopio repositoriosta hsateila/testaus-todo)
+- `tests/taskStore.test.js`: tehtävän 4 yksikkötestit testaussuunnitelman mukaan (YT-01–YT-09)
 
 ## Vapaaehtoinen extra: mitä muuta koodissa pitäisi muuttaa?
 
