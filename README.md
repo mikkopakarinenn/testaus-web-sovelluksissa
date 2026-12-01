@@ -23,6 +23,7 @@ Testit voi ajaa myös Cypressin omassa ikkunassa: käynnistä sovellus komennoll
 - `tehtava2/ravintola.js`: tehtävän 2 päivitetty ohjelmakoodi omilla muutoksilla
 - `tests/ravintola.test.js`: tehtävän 1 testit (1.1-1.3)
 - `tests/ravintola_updated.test.js`: tehtävän 2 testit (testitapaukset 1-3)
+- `tehtava4/T4_Todo_testaus.pdf` ja `.docx`: tehtävän 4 testaussuunnitelma
 - `tehtava4/`: testaus-todo-sovellus (`server.js` ja `public/`), kopio repositoriosta hsateila/testaus-todo
 - `tests/taskStore.test.js`: tehtävän 4 yksikkötestit testaussuunnitelman mukaan (YT-01–YT-09)
 - `cypress/e2e/todo.cy.js`: tehtävän 4 E2E-testit testaussuunnitelman mukaan (E2E-01–E2E-11)
