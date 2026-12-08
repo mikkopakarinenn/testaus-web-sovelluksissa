@@ -15,6 +15,8 @@ Tehtävän 4 E2E-testit (Cypress). Komento käynnistää sovelluksen osoitteesee
 npm run test:e2e
 ```
 
+Tehtävän 7 testit (`wikipedia.cy.js` ja `pizza.cy.js`) käyttävät oikeita sivustoja, joten ne vaativat verkkoyhteyden. Yksittäisen testitiedoston voi ajaa esim. komennolla `npx cypress run --spec cypress/e2e/pizza.cy.js` (sovellus pitää olla käynnissä `npm start`, koska `baseUrl` on asetettu).
+
 Testit voi ajaa myös Cypressin omassa ikkunassa: käynnistä sovellus komennolla `npm start` ja aja toisessa terminaalissa `npm run cy:open`.
 
 ## Tiedostot
@@ -28,6 +30,7 @@ Testit voi ajaa myös Cypressin omassa ikkunassa: käynnistä sovellus komennoll
 - `tests/taskStore.test.js`: tehtävän 4 yksikkötestit testaussuunnitelman mukaan (YT-01–YT-09)
 - `cypress/e2e/todo.cy.js`: tehtävän 4 E2E-testit testaussuunnitelman mukaan (E2E-01–E2E-11)
 - `cypress/e2e/wikipedia.cy.js`: tehtävän 7 E2E-tehtävä 1 (Jamk-haku Wikipediassa ja kielen vaihto englanniksi)
+- `cypress/e2e/pizza.cy.js`: tehtävän 7 E2E-tehtävä 2 (pizza-online: yhteystiedot, koko, pohja, täytteet ja loppusumma sekä muutama lisätesti)
 - `cypress.config.js`: Cypressin asetukset
 
 ## Vapaaehtoinen extra: mitä muuta koodissa pitäisi muuttaa?
@@ -41,4 +44,4 @@ Testit voi ajaa myös Cypressin omassa ikkunassa: käynnistä sovellus komennoll
 
 ## Tekoälyn käyttö
 
-Tehtävien tekemisessä on käytetty apuna tekoälyä (Claude). Sen avulla on tehty Vitest-ympäristön asennus sekä osa ohjelmakoodin muutoksista ja testeistä. Olen käynyt koodin läpi ja ajanut testit itse.
+Tehtävien tekemisessä on käytetty apuna tekoälyä. Sen avulla on tehty Vitest-ympäristön asennus sekä osa ohjelmakoodin muutoksista ja testeistä. Olen käynyt koodin läpi ja ajanut testit itse.
