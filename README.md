@@ -27,6 +27,7 @@ Testit voi ajaa myös Cypressin omassa ikkunassa: käynnistä sovellus komennoll
 - `tehtava4/`: testaus-todo-sovellus (`server.js` ja `public/`), kopio repositoriosta hsateila/testaus-todo
 - `tests/taskStore.test.js`: tehtävän 4 yksikkötestit testaussuunnitelman mukaan (YT-01–YT-09)
 - `cypress/e2e/todo.cy.js`: tehtävän 4 E2E-testit testaussuunnitelman mukaan (E2E-01–E2E-11)
+- `cypress/e2e/wikipedia.cy.js`: tehtävän 7 E2E-tehtävä 1 (Jamk-haku Wikipediassa ja kielen vaihto englanniksi)
 - `cypress.config.js`: Cypressin asetukset
 
 ## Vapaaehtoinen extra: mitä muuta koodissa pitäisi muuttaa?
