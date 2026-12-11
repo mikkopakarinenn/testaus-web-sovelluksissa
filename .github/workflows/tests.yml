@@ -1,0 +1,30 @@
+name: ToDo-testit
+
+on:
+  push:
+    branches: [testing]
+
+jobs:
+  yksikkotestit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Yksikkötestit (Vitest)
+        run: npx vitest run tests/taskStore.test.js
+
+  e2e-testit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: E2E-testit (Cypress)
+        run: npx start-server-and-test start http://localhost:5173/health "cypress run --spec cypress/e2e/todo.cy.js"
