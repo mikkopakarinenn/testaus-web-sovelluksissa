@@ -46,20 +46,32 @@ const list = /** @type {HTMLUListElement} */ (
 const emptyState = /** @type {HTMLElement} */ (
   document.getElementById('empty-state')
 );
+const priorityFilter = /** @type {HTMLElement} */ (
+  document.getElementById('priority-filter')
+);
 
 // State
 let tasks = loadTasks();
+/** Prioriteetti, jonka mukaan lista suodatetaan ('all' = ei suodatusta). */
+let activeFilter = 'all';
 
 // Render
 function render() {
   list.innerHTML = '';
-  if (!tasks.length) {
+  const visibleTasks =
+    activeFilter === 'all'
+      ? tasks
+      : tasks.filter((t) => t.priority === activeFilter);
+  if (!visibleTasks.length) {
+    emptyState.textContent = tasks.length
+      ? 'No tasks with this priority.'
+      : 'No tasks yet. Add your first task above.';
     emptyState.style.display = 'block';
     return;
   }
   emptyState.style.display = 'none';
 
-  sortTasks(tasks).forEach((t) => {
+  sortTasks(visibleTasks).forEach((t) => {
     const li = document.createElement('li');
     li.className = 'task' + (t.completed ? ' done' : '');
     li.dataset.id = t.id;
@@ -165,6 +177,19 @@ list.addEventListener('click', (e) => {
     saveTasks(tasks);
     render();
   }
+});
+
+// Priority filter (All / Low / Med / High)
+priorityFilter.addEventListener('click', (e) => {
+  const target = /** @type {HTMLElement} */ (e.target);
+  if (target.tagName !== 'BUTTON') return;
+  activeFilter = target.dataset.filter || 'all';
+  priorityFilter.querySelectorAll('button').forEach((btn) => {
+    const isActive = btn === target;
+    btn.classList.toggle('active', isActive);
+    btn.setAttribute('aria-pressed', String(isActive));
+  });
+  render();
 });
 
 // Initial paint

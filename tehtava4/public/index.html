@@ -56,10 +56,11 @@
     <section class="card">
       <div class="list-header">
         <h2>Tasks</h2>
-        <div class="legend">
-          <span class="pill low">Low</span>
-          <span class="pill medium">Med</span>
-          <span class="pill high">High</span>
+        <div class="legend" id="priority-filter">
+          <button type="button" class="pill all active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="pill low" data-filter="low" aria-pressed="false">Low</button>
+          <button type="button" class="pill medium" data-filter="medium" aria-pressed="false">Med</button>
+          <button type="button" class="pill high" data-filter="high" aria-pressed="false">High</button>
         </div>
       </div>
       <ul id="task-list" class="task-list"></ul>

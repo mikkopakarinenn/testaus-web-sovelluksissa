@@ -138,6 +138,12 @@ button:disabled {
 .pill.high {
   color: #c3425b;
 }
+.pill.all {
+  color: var(--text);
+}
+.pill.active {
+  outline: 2px solid currentColor;
+}
 
 .task-list {
   list-style: none;

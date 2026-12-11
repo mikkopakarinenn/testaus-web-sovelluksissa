@@ -27,4 +27,4 @@ jobs:
           cache: npm
       - run: npm ci
       - name: E2E-testit (Cypress)
-        run: npx start-server-and-test start http://localhost:5173/health "cypress run --spec cypress/e2e/todo.cy.js"
+        run: npx start-server-and-test start http://localhost:5173/health "cypress run --spec cypress/e2e/todo.cy.js,cypress/e2e/filter.cy.js"
